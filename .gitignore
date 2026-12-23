@@ -1,0 +1,33 @@
+# Build folders
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+*.cmake
+
+# CLion / JetBrains
+.idea/
+
+# VS Code
+.vscode/
+
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Logs and caches
+*.log
+*.cache
+*.tmp
+
+# OS-specific
+.DS_Store
+Thumbs.db
